@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# Virtual environments
+venv310/
+venv311/
+venv_streamlit/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.mp3
+*.wav
+*.temp
+temp_*
